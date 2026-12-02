@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Event Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header>
+    <div class="logo">Campus<span>Events</span></div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#events">Events</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#register">Register</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="banner">
+    <h1>Welcome to College Event Management</h1>
+    <p>Find, join and enjoy all the technical, cultural and sports events of our college in one place.</p>
+    <a href="#register" class="btn">Register Now</a>
+  </section>
+
+  <!-- About Section -->
+  <section class="about">
+    <h2>About Us</h2>
+    <p>This website helps students know about upcoming college events, check the schedule and register online. It is managed by the Student Activities Committee.</p>
+  </section>
+
+  <!-- Events Section -->
+  <section id="events">
+    <h2>Upcoming Events</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Code Sprint</h3>
+        <p class="tag">Technical</p>
+        <p>A 3-hour coding contest to test your programming and problem-solving skills.</p>
+        <p class="date">📅 10 Jan 2027 | 📍 Computer Lab</p>
+      </div>
+      <div class="card">
+        <h3>Tech Quiz</h3>
+        <p class="tag">Technical</p>
+        <p>Answer questions on computers, technology and general science in teams of two.</p>
+        <p class="date">📅 12 Jan 2027 | 📍 Seminar Hall</p>
+      </div>
+      <div class="card">
+        <h3>Cultural Fest</h3>
+        <p class="tag">Cultural</p>
+        <p>Dance, music, drama and fashion show performances by students.</p>
+        <p class="date">📅 15 Jan 2027 | 📍 Open Auditorium</p>
+      </div>
+      <div class="card">
+        <h3>Sports Meet</h3>
+        <p class="tag">Sports</p>
+        <p>Cricket, football, volleyball, chess and athletics competitions.</p>
+        <p class="date">📅 20 Jan 2027 | 📍 College Ground</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule Section -->
+  <section id="schedule">
+    <h2>Event Schedule</h2>
+    <table>
+      <tr>
+        <th>S.No</th>
+        <th>Event</th>
+        <th>Date</th>
+        <th>Time</th>
+        <th>Venue</th>
+      </tr>
+      <tr><td>1</td><td>Code Sprint</td><td>10 Jan 2027</td><td>10:00 AM</td><td>Computer Lab</td></tr>
+      <tr><td>2</td><td>Tech Quiz</td><td>12 Jan 2027</td><td>2:00 PM</td><td>Seminar Hall</td></tr>
+      <tr><td>3</td><td>Cultural Fest</td><td>15 Jan 2027</td><td>5:00 PM</td><td>Open Auditorium</td></tr>
+      <tr><td>4</td><td>Sports Meet</td><td>20 Jan 2027</td><td>8:00 AM</td><td>College Ground</td></tr>
+    </table>
+  </section>
+
+  <!-- Registration Form -->
+  <section id="register">
+    <h2>Event Registration</h2>
+    <form>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label for="roll">Roll Number</label>
+      <input type="text" id="roll" placeholder="Enter your roll number" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <label for="branch">Branch</label>
+      <select id="branch">
+        <option>CSE</option>
+        <option>ECE</option>
+        <option>EEE</option>
+        <option>MECH</option>
+        <option>CIVIL</option>
+      </select>
+
+      <label for="event">Select Event</label>
+      <select id="event">
+        <option>Code Sprint</option>
+        <option>Tech Quiz</option>
+        <option>Cultural Fest</option>
+        <option>Sports Meet</option>
+      </select>
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📧 events@college.edu</p>
+    <p>📞 +91 98765 43210</p>
+    <p>🏫 Student Activities Office, Main Block</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 College Event Management | Mini Project by CSE Student</p>
+  </footer>
+
+</body>
+</html>
